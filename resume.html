@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Resume</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 40px;
+      background: #fff;
+      color: #000;
+      line-height: 1.6;
+    }
+    .container {
+      max-width: 900px;
+      margin: auto;
+      border: 1px solid #ccc; /* manipis na border sa buong resume */
+      padding: 30px;
+      box-sizing: border-box;
+    }
+    /* HEADER LAYOUT */
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 30px;
+    }
+    .header-left {
+      max-width: 70%;
+    }
+    .header-left h1 {
+      margin: 0;
+      font-size: 28px;
+      font-weight: bold;
+      letter-spacing: 1px;
+    }
+    .header-left p {
+      margin: 3px 0;
+      font-size: 14px;
+      color: #333;
+    }
+    .header-right img {
+      width: 200px;
+      height: 200px;
+      border-radius: 50%;
+      object-fit: cover;
+    }
+    section {
+      margin-bottom: 28px;
+    }
+    h2 {
+      font-size: 18px;
+      border-bottom: 1px solid #bbb;
+      padding-bottom: 6px;
+      margin-bottom: 12px;
+      font-weight: bold;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+    ul {
+      list-style-type: disc;
+      padding-left: 25px;
+    }
+    li {
+      margin-bottom: 6px;
+    }
+    /* Two-column layout */
+    .two-column {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px;
+    }
+  /* Responsive adjustments */
+    @media (max-width: 768px) {
+      header {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+      .header-right {
+        align-self: center;
+      }
+      .two-column {
+        grid-template-columns: 1fr; /* single column on smaller screens */
+      }
+      .header-right img {
+        width: 130px;
+        height: 130px;
+      }
+    }
+
+    @media (max-width: 480px) {
+      body {
+        padding: 10px;
+      }
+      .container {
+        padding: 15px;
+      }
+      .header-left h1 {
+        font-size: 22px;
+      }
+      h2 {
+        font-size: 16px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <!-- HEADER -->
+    <header>
+      <div class="header-left">
+        <h1>DOON, CHARISH H.</h1>
+        <p>1157 Ignacio Doon Sr. St, Karuhatan, Valenzuela City</p>
+        <p>📞 09388205999</p>
+        <p>✉️ dooncharishh@gmail.com</p>
+      </div>
+      <div class="header-right">
+        <img src="cha.jpeg.jpg" alt="Profile Picture">
+      </div>
+    </header>
+
+    <!-- PERSONAL INFO -->
+    <section>
+      <h2>Personal Info</h2>
+      <div class="two-column">
+        <div>
+          <p>Birthday: May 15, 2006</p>
+          <p>Age: 19 years old</p>
+          <p>Religion: Born-Again Christian</p>
+          <p>Height: 5'4</p>
+        </div>
+        <div>
+          <p>Weight: 40kg</p>
+          <p>Nickname: Cha</p>
+          <p>Nationality: Filipino</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- OBJECTIVE -->
+    <section>
+      <h2>Objective</h2>
+      <p>Aspiring professional eager to launch a career in the dynamic intersection of design, management, creation, and technology. A dedicated learner with a passion for design aesthetics and a drive to master technical tools. Seeking an entry-level role where I can apply my foundational design knowledge, cultivate my project management abilities, and contribute to innovative solutions. Excited to collaborate with experienced professionals, develop my skill set, and contribute to the seamless convergence of creativity and technical expertise.</p>
+    </section>
+
+    <!-- SKILLS -->
+    <section>
+      <h2>Skills</h2>
+      <div class="two-column">
+        <ul>
+          <li>Computer Hardware Servicing</li>
+          <li>Web Development (HTML, CSS)</li>
+          <li>Database Management</li>
+          <li>Graphic Design (Photoshop, Illustrator)</li>
+          <li>Responsive Design</li>
+          <li>Front-End Frameworks</li>
+        </ul>
+        <ul>
+          <li>Problem-Solving</li>
+          <li>Technical Support</li>
+          <li>Visual Design</li>
+          <li>Collaboration & Communication</li>
+          <li>Programming</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- EDUCATIONAL BACKGROUND -->
+    <section>
+      <h2>Educational Background</h2>
+      <p><b>Global Reciprocal Colleges</b> – Bachelor of Science in Information Technology (2024–2028)</p>
+      <p><b>School of Leadership Graduates</b> (2021–2025)</p>
+      <p><b>Senior High School:</b> Datamex College of Saint Adeline Valenzuela – ICT 12 (2022–2024), <b>Rank 4: With Highest Honor</b></p>
+      <p><b>Junior High School:</b> Malinta National High School (2018–2022), <b>With Honors</b></p>
+    </section>
+
+    <!-- CERTIFICATES -->
+    <section>
+      <h2>Certificates & Awards</h2>
+      <ul>
+        <li>Rank 2: Photo Manipulation (2025)</li>
+        <li>School of Leadership (2021–2025)</li>
+        <li>Seminar on Cybersecurity (2024)</li>
+      </ul>
+    </section>
+
+    <!-- WORK EXPERIENCE -->
+    <section>
+      <h2>Work Experience</h2>
+      <ul>
+        <li><b>Light of the World Christian Center</b> – Technical & Multimedia (2020-2025)</li>
+        <li><b>Junior Graphic Designer | WORK WITH GRACE</b> (2021–2025) – Content creation, Amazon storefront design, brand development, social media management.</li>
+        <li><b>Amazon Content Creator | Voyageur</b> (2023–2025) – Designed A+ content & storefronts to boost conversions.</li>
+        <li><b>Freelance Assistant Designer | Atrium & Emapta</b> (2021–2022)</li>
+        <li><b>Jr. Social Media Manager & Designer | NJSBDC & SM Marriages, New Jersey</b> (2021–2022)</li>
+        <li><b>Product Editor | Cristalie Home Furniture</b> (Aug 2021 – Sep 2021)</li>
+        <li><b>Encoder (Programmer Assistant, Part-time)</b> (Jan 2022 – Feb 2022)</li>
+        <li><b>Graphic Designer (Part-time)</b></li>
+        <li><b>Personal Business</b> – Charcuterie, Photography, Layout Design, Printing</li>
+        <li><b>Work Immersion – Computer Laboratory Assistant</b> – Formatting, Hardware Servicing</li>
+      </ul>
+    </section>
+
+    <!-- REFERENCES -->
+    <section>
+      <h2>Character References</h2>
+      <ul>
+        <li>Ms. Nimfa Grace Cruz</li>
+        <li>Ptr. Emerson Santiago</li>
+        <li>Ptr. Rean Aguilar</li>
+      </ul>
+    </section>
+  </div>
+</body>
+</html>
